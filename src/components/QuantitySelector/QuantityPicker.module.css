@@ -1,0 +1,21 @@
+.wrapper {
+  margin-top: 24px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.controls button {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.controls span {
+  min-width: 30px;
+  text-align: center;
+  font-weight: 600;
+}

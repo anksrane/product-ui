@@ -1,0 +1,67 @@
+.wrapper {
+  margin-top: 60px;
+  width: 100%;
+}
+
+.tabs {
+  display: flex;
+  /* gap: 16px; */
+  /* margin-bottom: 24px; */
+}
+
+.tabs button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 10px 15px;
+  background-color: #f2f3f5;
+  border: 1px solid #d0d0d0;
+}
+
+.active {
+  /* border-bottom: 2px solid black; */
+  font-weight: 600;
+}
+
+.content {
+  border: 1px solid #ddd;
+  padding: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.accordionItem {
+  border: 1px solid #ddd;
+}
+
+.accordionHeader {
+  width: 100%;
+  border: none;
+  background: none;
+
+  display: flex;
+  justify-content: space-between;
+
+  padding: 15px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+  font-weight: 600;
+}
+.accordionHeader.active{
+  border-bottom: 1px solid #d0d0d0;
+}
+
+
+.accordionContent {
+  padding: 20px;
+}

@@ -1,0 +1,3 @@
+.productName{
+    font-size: calc(26px + (32 - 26) * ((100vw - 320px) / (1920 - 320)));
+}
