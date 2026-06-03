@@ -1,4 +1,4 @@
-# Premium Outdoor Gear Store - Product Detail Page
+# Product Detail Page
 
 A responsive Product Detail Page (PDP) built using React and Vite.
 

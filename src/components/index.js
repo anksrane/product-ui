@@ -6,6 +6,8 @@ import QuantityPicker from "../components/QuantitySelector/QuantityPicker";
 import AddToCart from "../components/AddToCart/AddToCart";
 import DeliveryEstimate from "./DeliveryEstimate/DeliveryEstimate";
 
+import Loader from "./Loader/Loader";
+
 export {
     ProductGallery,
     ProductInfo,
@@ -13,5 +15,7 @@ export {
     VariantSelector,
     QuantityPicker,
     AddToCart,
-    DeliveryEstimate
+    DeliveryEstimate,
+
+    Loader
 }

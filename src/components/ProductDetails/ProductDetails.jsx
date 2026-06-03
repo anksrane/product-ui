@@ -1,5 +1,6 @@
 import { useState } from "react";
 import useMediaQuery from "../../hooks/useMediaQuery";
+import { IoStar } from "react-icons/io5";
 import styles from "./ProductDetails.module.css";
 
 import {
@@ -49,7 +50,7 @@ const ProductDetails = ({ description }) => {
                             </h4>
 
                             <p>
-                                ⭐
+                                <IoStar className={styles.star} />
                                 {
                                     review.rating
                                 }

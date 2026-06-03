@@ -1,19 +1,7 @@
-.page {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 40px 20px;
-}
-
-.layout {
-  display: grid;
-  grid-template-columns: 55% 45%;
-  gap: 40px;
-  align-items: start;
-}
-
-@media (max-width: 767px) {
-  .page{width: 100%; padding: 15px;}
-  .layout {
-    grid-template-columns: 1fr;
-  }
+.page{max-width:1200px;margin:0 auto;padding:40px 20px}
+.layout{display:grid;grid-template-columns:55% 40%;gap:40px;align-items:start}
+@media (max-width:767px){
+  .page{width:100%;padding:0}
+  .layout{padding:15px}
+  .layout{grid-template-columns:1fr}
 }

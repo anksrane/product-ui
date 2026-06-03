@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { getProduct } from "../services/productService";
 
-import { ProductGallery, ProductInfo, ProductDetails } from "../components/index";
+import { ProductGallery, ProductInfo, ProductDetails, Loader } from "../components/index";
 
 import styles from "./ProductPage.module.css";
 
@@ -148,7 +148,7 @@ const ProductPage = () => {
         });
     };
 
-    if (loading) return <h2>Loading...</h2>;
+    if (loading) return <Loader />;
 
     if (error) return <h2>{error}</h2>;
 
