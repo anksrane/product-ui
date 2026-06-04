@@ -18,7 +18,12 @@ export const CartProvider = ({ children }) => {
 
     useEffect(() => {
         localStorage.setItem('cart', JSON.stringify(cart))
-    }, [cart])
+    }, [cart]);
+
+    useState(()=> {
+        console.log(cart);
+        console.log(cart.length);
+    }, cart);
 
     return (
         <CartContext.Provider

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { getProduct } from "../services/productService";
 
-import { ProductGallery, ProductInfo, ProductDetails, Loader } from "../components/index";
+import { ProductGallery, ProductInfo, ProductDetails, Loader, Toast } from "../components/index";
 
 import styles from "./ProductPage.module.css";
 
@@ -21,6 +21,7 @@ const ProductPage = () => {
     const [selectedColor, setSelectedColor] = useState(searchParams.get("color") || "Blue");
     const [selectedSize, setSelectedSize] = useState(searchParams.get("size") || "M");
     const [quantity, setQuantity] = useState(1);
+    const [showMessage, setShowMessage] = useState(false);
 
     // Get all colors
     const colors = [
@@ -146,6 +147,12 @@ const ProductPage = () => {
                 },
             ];
         });
+
+        setShowMessage(true);
+
+        setTimeout(() => {
+            setShowMessage(false);
+        }, 2000);        
     };
 
     if (loading) return <Loader />;
@@ -179,6 +186,13 @@ const ProductPage = () => {
                 <ProductDetails
                     description={product.description}
                 />
+                {
+                    showMessage && (
+                        <Toast
+                            message="Product added to cart"
+                        />
+                    )
+                }                
             </div>
         </>
     );

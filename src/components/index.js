@@ -5,6 +5,8 @@ import VariantSelector from "../components/VariantSelector/VariantSelector";
 import QuantityPicker from "../components/QuantitySelector/QuantityPicker";
 import AddToCart from "../components/AddToCart/AddToCart";
 import DeliveryEstimate from "./DeliveryEstimate/DeliveryEstimate";
+import Toast from "./Toast/Toast";
+import Header from "./Header/Header";
 
 import Loader from "./Loader/Loader";
 
@@ -16,6 +18,8 @@ export {
     QuantityPicker,
     AddToCart,
     DeliveryEstimate,
+    Toast,
+    Header,
 
     Loader
 }
